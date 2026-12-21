@@ -8,13 +8,13 @@ targets:
     type: application
     platform: iOS
     sources:
-      - Sources
-      - path: Web
-        type: folder
+      - path: SamlaApp.swift
+      - path: index.html
+        buildPhase: resources
     info:
-      path: Sources/Info.plist
+      path: Info.plist
       properties:
-        CFBundleDisplayName: صَمْلَة
+        CFBundleDisplayName: Samla
         CFBundleShortVersionString: "1.0"
         CFBundleVersion: "1"
         UILaunchScreen: {}

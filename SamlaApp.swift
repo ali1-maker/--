@@ -21,7 +21,7 @@ struct WebView: UIViewRepresentable {
         web.backgroundColor = UIColor(red: 0.07, green: 0.07, blue: 0.07, alpha: 1)
         web.scrollView.contentInsetAdjustmentBehavior = .never
         web.scrollView.bounces = false
-        if let url = Bundle.main.url(forResource: "index", withExtension: "html", subdirectory: "Web") {
+        if let url = Bundle.main.url(forResource: "index", withExtension: "html") {
             web.loadFileURL(url, allowingReadAccessTo: url.deletingLastPathComponent())
         }
         return web
